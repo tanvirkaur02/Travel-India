@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html>
 
@@ -8,78 +9,65 @@
 
 <body>
 
-    <h1> Customer Reviews</h1>
+    <h1>Customer Reviews</h1>
 
     <nav>
         <a href="travel.html">Home</a>
         <a href="destination.html">Destinations</a>
         <a href="packages.html">Packages</a>
         <a href="gallery.html">Gallery</a>
-<a href="about us.html">About Us</a>
+        <a href="about.html">About Us</a>
         <a href="booking.html">Booking</a>
-         <a href="reviews.html">Reviews</a>
+        <a href="reviews.html">Reviews</a>
         <a href="contact.html">Contact Us</a>
     </nav>
 
     <hr>
 
     <h2>What Our Travellers Say</h2>
-<div class="reviews">
-<h3>*****</h3>
-    <p>
-        <b>Jasmeen</b>
-    </p>
-    <p>
-        "I had a wonderful trip to kashmir The whole journey
-        was comfortable and enjoyable."
-    </p>
 
-    <hr>
+    <div class="reviews" id="reviews">
 
-<h3>*****</h3>
-       <p>
-        <b>Arjun</b>
-    </p>
-    <p>
-        "Goa was amazing! The trip was well planned and
-        we had a great experience."
-    </p>
+        <h3>*****</h3>
+        <p><b>Jasmeen</b></p>
+        <p>"I had a wonderful trip to kashmir. The whole journey
+            was comfortable and enjoyable."</p>
 
-    <hr>
+        <hr>
 
-<h3>****</h3>
-      <p>
-        <b>Priya</b>
-    </p>
-    <p>
-        "Jaipur was beautiful. I really enjoyed visiting
-        the forts and palaces."
-    </p>
+        <h3>*****</h3>
+        <p><b>Arjun</b></p>
+        <p>"Goa was amazing! The trip was well planned and
+            we had a great experience."</p>
 
-    <hr>
+        <hr>
 
-   
-<h3>*****</h3>   <p>
-        <b>Rahul</b>
-    </p>
+        <h3>****</h3>
+        <p><b>Priya</b></p>
+        <p>"Jaipur was beautiful. I really enjoyed visiting
+            the forts and palaces."</p>
 
-    <p>
-        "Kerala was peaceful and beautiful. I would
-        definitely love to visit again."
-    </p>
-</div>
+        <hr>
+
+        <h3>*****</h3>
+        <p><b>Rahul</b></p>
+        <p>"Kerala was peaceful and beautiful. I would
+            definitely love to visit again."</p>
+
+    </div>
+
     <hr>
 
     <h2>Share Your Experience</h2>
 
-    <form class="review-form">
+    <form class="review-form" onsubmit="return addReview()">
 
         <label>Your Name:</label><br>
-        <input type="text" name="name" placeholder="Enter your name">
+        <input type="text" id="reviewName" placeholder="Enter your name" required>
         <br><br>
 
         <label>Your Rating:</label><br>
-        <select name="rating">
+        <select id="reviewRating">
             <option>***** Excellent</option>
             <option>**** Very Good</option>
             <option>*** Good</option>
@@ -90,8 +78,8 @@
         <br><br>
 
         <label>Your Review:</label><br>
-        <textarea name="review" rows="5" cols="40"
-                  placeholder="Write your review"></textarea>
+        <textarea id="reviewText" rows="5" cols="40"
+            placeholder="Write your review" required></textarea>
 
         <br><br>
 
@@ -102,11 +90,13 @@
 
     <hr>
 
-  <footer>
-    <p><b>Travel India</b></p>
-    <p>Explore India. Create Memories.</p>
-    <p>© 2026 Travel India. All Rights Reserved.</p>
-</footer>
-</body>
+    <footer>
+        <p><b>Travel India</b></p>
+        <p>Explore India. Create Memories.</p>
+        <p>© 2026 Travel India. All Rights Reserved.</p>
+    </footer>
 
+    <script src="script.js"></script>
+
+</body>
 </html>

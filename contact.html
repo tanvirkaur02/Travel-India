@@ -1,12 +1,14 @@
+
 <!DOCTYPE html>
 <html>
 
 <head>
-    <title>Travel India- Contact Us</title>
+    <title>Travel India - Contact Us</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+
     <h1>Contact Us</h1>
 
     <nav>
@@ -14,88 +16,120 @@
         <a href="destination.html">Destinations</a>
         <a href="packages.html">Packages</a>
         <a href="gallery.html">Gallery</a>
-<a href="about us.html">About Us</a>
-<a href="booking.html">Book now</a> 
- <a href="reviews.html">Reviews</a> 
- <a href="contact.html">Contact Us</a>
+        <a href="about.html">About Us</a>
+        <a href="booking.html">Book Now</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="contact.html">Contact Us</a>
     </nav>
 
     <hr>
-<div class="contact-container">
 
-    <h2>Get in Touch With Us</h2>
+    <div class="contact-container">
 
-    <p>
-        Have a question or want to plan your next trip?
-        Contact us and we will be happy to help you.
-    </p>
-<div class="contact-box">
+        <h2>Get in Touch With Us</h2>
 
-    <h3> Our Address</h3>
-    <p>
-        Travel India<br>
-        Main Market, Chandigarh, Punjab<br>
-        India
-    </p></div>
-<div class="contact-box">
-    <h3> Phone</h3>
-    <p>+91 98765 43210</p>
-</div>
-<div class="contact-box">
-    <h3>Email</h3>
-    <p>travelIndia@gmail.com</p>
-</div>
-<div class="contact-box">
-    <h3> Opening Hours</h3>
-    <p>
-        Monday - Saturday: 9:00 AM - 6:00 PM<br>
-        Sunday: 10:00 AM - 2:00 PM
-    </p>
-</div>
-    <hr>
+        <p>
+            Have a question or want to plan your next trip?
+            Contact us and we will be happy to help you.
+        </p>
 
-    <h2>Send Us a Message</h2>
+        <div class="contact-box">
 
-    <form>
+            <h3>Our Address</h3>
 
-        <label>Name:</label><br>
-        <input type="text" name="name"><br><br>
+            <p>
+                Travel India<br>
+                Main Market, Chandigarh, Punjab<br>
+                India
+            </p>
 
-        <label>Email:</label><br>
-        <input type="email" name="email"><br><br>
+        </div>
 
-        <label>Phone:</label><br>
-        <input type="tel" name="phone"><br><br>
+        <div class="contact-box">
 
-        <label>Choose Destination:</label><br>
-        <select name="destination">
-            <option>Manali</option>
-            <option>Goa</option>
-            <option>Jaipur</option>
-            <option>Kerala</option>
-            <option>Kashmir</option>
-            <option>Andaman Islands</option>
-<option>Punjab</option>
-        </select>
+            <h3>Phone</h3>
+            <p>+91 98765 43210</p>
 
-        <br><br>
+        </div>
 
-        <label>Your Message:</label><br>
-        <textarea name="message" rows="5" cols="30"></textarea>
+        <div class="contact-box">
 
-        <br><br>
+            <h3>Email</h3>
+            <p>travelIndia@gmail.com</p>
 
-        <input type="submit" value="Send Message">
-        <input type="reset" value="Clear">
+        </div>
 
-    </form></div>
+        <div class="contact-box">
 
-    
-<footer>
-    <p><b>Travel India</b></p>
-    <p>Explore India. Create Memories.</p>
-    <p>© 2026 Travel India. All Rights Reserved.</p>
-</footer>
+            <h3>Opening Hours</h3>
+
+            <p>
+                Monday - Saturday: 9:00 AM - 6:00 PM<br>
+                Sunday: 10:00 AM - 2:00 PM
+            </p>
+
+        </div>
+
+        <hr>
+
+        <h2>Send Us a Message</h2>
+
+        <form onsubmit="return sendMessage()">
+
+            <label>Name:</label><br>
+            <input type="text" name="name" id="contactName"
+                   placeholder="Enter your name" required>
+            <br><br>
+
+            <label>Email:</label><br>
+            <input type="email" name="email" id="contactEmail"
+                   placeholder="Enter your email" required>
+            <br><br>
+
+            <label>Phone:</label><br>
+            <input type="tel" name="phone"
+                   placeholder="Enter your phone number">
+            <br><br>
+
+            <label>Choose Destination:</label><br>
+
+            <select name="destination">
+                <option>Manali</option>
+                <option>Goa</option>
+                <option>Jaipur</option>
+                <option>Kerala</option>
+                <option>Kashmir</option>
+                <option>Andaman Islands</option>
+                <option>Punjab</option>
+            </select>
+
+            <br><br>
+
+            <label>Your Message:</label><br>
+
+            <textarea name="message" id="contactMessage"
+                      rows="5" cols="30"
+                      placeholder="Write your message"
+                      required></textarea>
+
+            <br><br>
+
+            <input type="submit" value="Send Message">
+            <input type="reset" value="Clear">
+
+        </form>
+
+        <p id="confirmation"></p>
+
+    </div>
+
+    <footer>
+        <p><b>Travel India</b></p>
+        <p>Explore India. Create Memories.</p>
+        <p>© 2026 Travel India. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
 </body>
-
 </html>

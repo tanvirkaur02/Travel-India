@@ -1,70 +1,99 @@
 
-header{
-background-color: white;
-padding:10px;
+/* HEADER */
+header {
+    background-color: #FFFFFF;
+    padding: 10px;
 }
+
 body {
-    font-family:Roman;
+    font-family: "Times New Roman", serif;
     margin: 0;
     padding: 0 30px;
-    background-color: #fff8f0;
-box-sizing: border-box;
-    color: #263238;
+    background-color: #EAFBFC;
+    color: #29464D;
 }
-/* HOME HERO SECTION */
 
+* {
+    box-sizing: border-box;
+}
+
+/* LOGO */
+.top-header {
+    text-align: center;
+}
+
+.top-header img,
+.top-header h1 {
+    display: inline-block;
+    vertical-align: middle;
+    margin-right: 200px;
+}
+
+/* HOME HERO SECTION */
 .hero {
     background-image: url("https://www.irctctourism.com/all-india-tour-packages/img/1stsection.jpg");
     background-size: cover;
     background-position: center;
     text-align: center;
     padding: 120px 20px;
-    color: white;
+    color: #FFFFFF;
+    position: relative;
+  
 }
 
+
 .hero h1 {
-    color: red;
+    color: #173B43;
     font-size: 45px;
     margin-bottom: 15px;
-text-shadow: 2px 2px 5px black;
+    text-shadow: 2px 2px 5px #FFFFFF;
 }
 
 .hero h2 {
- color: white;
+    color: #173B43;
     font-size: 28px;
-    text-shadow: 2px 2px 5px black;
-    
+    background-color: rgba(255, 255, 255, 0.82);
+    text-shadow: 2px 2px 5px #FFFFFF;
 }
 
 .hero p {
-
-    background-color: rgba(0, 0, 0, 0.35);
+    display: inline-block;
+    max-width: 850px;
+    background-color: rgba(255, 255, 255, 0.82);
+    color: #173B43;
     padding: 10px;
     border-radius: 8px;
-text-shadow: 2px 2px 5px black;
+    text-shadow: none;
 }
-   }
-
 
 /* HERO BUTTON */
-
 .hero-button {
     display: inline-block;
-    background-color: #263298;
-    color: white;
+    background-color: #08B7B7;
+    color: #FFFFFF;
     text-decoration: none;
     padding: 14px 28px;
     border-radius: 25px;
     font-weight: bold;
     margin-top: 15px;
+    transition: 0.3s ease;
 }
 
 .hero-button:hover {
-    background-color:  #475a64;
-   
+    background-color: #173B43;
+    color: #FFFFFF;
 }
 
-/*INDEX PAGE*/
+/* INDEX PAGE */
+.index {
+    width: 80%;
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #FFFFFF;
+    border: 1px solid #C8E8EC;
+    border-radius: 12px;
+}
 
 .travel-options {
     display: flex;
@@ -78,49 +107,47 @@ text-shadow: 2px 2px 5px black;
 .option {
     width: 250px;
     padding: 20px;
-    background-color: #f1f5f3;
-    border: 1px solid #d6c29c;
+    background-color: #CFF3F8;
+    border: 1px solid #A9DDE3;
     border-radius: 10px;
     text-align: center;
 }
 
 .option h3 {
-    color: #28564f;
+    color: #173B43;
 }
 
 .option p {
     line-height: 1.5;
-
 }
-/*DESTINATION PAGE*/
+
+/* DESTINATION PAGE */
 .destination {
     text-align: center;
 }
 
 .place {
-    background-color: #f5f5f5;
+    background-color: #FFFFFF;
     padding: 20px;
     margin: 20px auto;
     max-width: 700px;
     border-radius: 10px;
-border:1px solid #d2691e;
+    border: 1px solid #C8E8EC;
 }
 
-.place h3{
-text-align: center;
+.place h3 {
+    text-align: center;
     font-size: 26px;
-    color:  #c45b3c;;
-    background-color: #f3e4c3;
+    color: #FFFFFF;
+    background-color: #08B7B7;
     width: fit-content;
     margin: 20px auto;
     padding: 10px 30px;
     border-radius: 20px;
-    border: 2px solid #d2691e;
+    border: 2px solid #08B7B7;
 }
 
-
-/*PACKAGES*/
-
+/* PACKAGES */
 .packages {
     width: 80%;
     max-width: 1000px;
@@ -128,37 +155,36 @@ text-align: center;
 }
 
 .package {
-    background-color: #f5f5f5;
+    background-color: #FFFFFF;
     padding: 25px;
     margin: 25px 0;
     border-radius: 10px;
-border:1px solid  #c45b3c;;
+    border: 1px solid #C8E8EC;
 }
 
 .package h3 {
     text-align: center;
     font-size: 26px;
-    color:  #c45b3c;;
-    background-color: #f3e4c3;
+    color: #FFFFFF;
+    background-color: #08B7B7;
     width: fit-content;
     margin: 20px auto;
     padding: 10px 30px;
     border-radius: 20px;
-    border: 2px solid #d2691e;
+    border: 2px solid #08B7B7;
 }
 
 .package p {
     line-height: 1.6;
-margin-left:20px;
+    margin-left: 20px;
 }
 
 .package ul {
     line-height: 1.8;
-margin-left:20px;
+    margin-left: 20px;
 }
 
-/*GALLERY*/
-
+/* GALLERY */
 .gallery {
     width: 90%;
     margin: 30px auto;
@@ -171,20 +197,19 @@ margin-left:20px;
 .gallery-item h3 {
     text-align: center;
     margin-bottom: 20px;
-font-size:26px;
-    color: #28564f;
-    background-color: #f3e4c3;
+    font-size: 26px;
+    color: #173B43;
+    background-color: #CFF3F8;
     width: fit-content;
     margin: 20px auto;
     padding: 10px 30px;
     border-radius: 20px;
-    border: 2px solid #d2691e;
-}
+    border: 2px solid #A9DDE3;
 }
 
 .gallery-item img {
-    display: block;
-    width: 500px;
+    display: inline-block;
+    width: 600px;
     height: 280px;
     object-fit: cover;
     margin: 15px auto;
@@ -196,25 +221,25 @@ font-size:26px;
 }
 
 /* ABOUT US */
-
 .about us {
     width: 80%;
     max-width: 900px;
     margin: 30px auto;
 }
 
-.about{
-    background-color: #f5f5f5;
+.about {
+    background-color: #FFFFFF;
     padding: 25px;
     margin: 25px 0;
     border-radius: 12px;
-    border: 1px solid #d2691e;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+    border: 1px solid #C8E8EC;
+    box-shadow: 0 4px 10px rgba(23, 59, 67, 0.12);
 }
 
 .about h2 {
-    color: #28564f;
+    color: #173B43;
     margin-top: 0;
+     cursor: pointer;
 }
 
 .about p {
@@ -225,28 +250,28 @@ font-size:26px;
     line-height: 1.8;
 }
 
-/*BOOKING*/
+/* BOOKING */
 .booking-container {
     width: 80%;
     max-width: 800px;
     margin: 0 auto;
-padding: 30px;
-    background-color: #fffdf8;
+    padding: 30px;
+    background-color: #FFFFFF;
     border-radius: 18px;
-    box-shadow: 0 5px 18px rgba(0,0,0,0.15);
-    border: 1px solid #ead8b8;
+    box-shadow: 0 5px 18px rgba(23, 59, 67, 0.12);
+    border: 1px solid #C8E8EC;
 }
 
 .booking-section {
-    background-color: #f8f3e8;
+    background-color: #CFF3F8;
     padding: 20px;
     margin: 20px 0;
     border-radius: 12px;
-    border-left: 5px solid #d2691e;
+    border-left: 5px solid #08B7B7;
 }
 
 .booking-section h3 {
-    color: #28564f;
+    color: #173B43;
     text-align: left;
 }
 
@@ -259,26 +284,25 @@ padding: 30px;
 .booking-form input,
 .booking-form select,
 .booking-form textarea {
-    width: 500px;
-max-width:12px
-     padding: 12px;
+    width: 100%;
+    max-width: 500px;
+    padding: 12px;
     box-sizing: border-box;
 }
 
-/*REVIEW PAGE*/
-
+/* REVIEW PAGE */
 .reviews {
     width: 80%;
     max-width: 800px;
     margin: 20px auto;
     padding: 20px;
-    background-color: #f8f3e8;
-    border: 1px solid #d2691e;
+    background-color: #FFFFFF;
+    border: 1px solid #C8E8EC;
     border-radius: 12px;
 }
 
 .reviews h3 {
-    color: #28564f;
+    color: #173B43;
 }
 
 .review-form {
@@ -286,33 +310,33 @@ max-width:12px
     max-width: 700px;
     margin: 30px auto;
     padding: 25px;
-    background-color: #f8f3e8;
-    border: 1px solid #d2691e;
+    background-color: #FFFFFF;
+    border: 1px solid #C8E8EC;
     border-radius: 12px;
 }
-/*CONTACT PAGE*/
 
+/* CONTACT PAGE */
 .contact-container {
     width: 80%;
     max-width: 900px;
     margin: 35px auto;
     padding: 30px;
-    background-color: #f8f3e8;
-    border: 1px solid #d2691e;
+    background-color: #FFFFFF;
+    border: 1px solid #C8E8EC;
     border-radius: 15px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+    box-shadow: 0 4px 10px rgba(23, 59, 67, 0.12);
 }
 
 .contact-box {
     padding: 15px 20px;
     margin: 15px 0;
-    border-left: 5px solid #d2691e;
-    background-color: #fffdf8;
+    border-left: 5px solid #08B7B7;
+    background-color: #CFF3F8;
     border-radius: 8px;
 }
 
 .contact-box h3 {
-    color: #28564f;
+    color: #173B43;
     margin-top: 0;
 }
 
@@ -320,62 +344,50 @@ max-width:12px
     margin: 8px 0;
 }
 
-/*HEADINGS */
-
+/* HEADINGS */
 h1 {
     text-align: center;
-    color: #28564f;
+    color: #173B43;
     font-size: 38px;
     margin: 35px auto;
     padding: 15px 35px;
-
-    background-color: #f3e4c3;
-
+    background-color: #CFF3F8;
     width: fit-content;
     border-radius: 15px;
-
-    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.18);
-
-    text-shadow: 2px 2px 3px rgba(0, 0, 0, 0.45);
-
-    border-bottom: 4px solid #d2691e;
+    box-shadow: 0 5px 12px rgba(23, 59, 67, 0.12);
+    text-shadow: none;
+    border-bottom: 4px solid #08B7B7;
 }
 
 h2 {
-    
     text-align: center;
-    color: #28564f;
+    color: #173B43;
     font-size: 30px;
     margin: 40px auto 30px;
     padding-bottom: 10px;
     width: fit-content;
-
-    border-bottom: 4px solid #d2691e;
-
-    text-shadow: 1px 2px 3px rgba(0, 0, 0, 0.2);
+    border-bottom: 4px solid #08B7B7;
+    text-shadow: none;
 }
 
 h3 {
-    color: #f4511e;
+    color: #173B43;
 }
 
 h4 {
-    color: #00695c;
+    color: #173B43;
 }
 
-
-/*   NAVIGATION BAR */
-
+/* NAVIGATION BAR - DARK COLOUR */
 nav {
-    background-color: #00695c;
+    background-color: #173B43;
     padding: 18px;
     text-align: center;
-    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
-    
+    box-shadow: 0 3px 8px rgba(23, 59, 67, 0.15);
 }
 
 nav a {
-    color: white;
+    color: #FFFFFF;
     text-decoration: none;
     margin: 0 14px;
     font-size: 16px;
@@ -383,67 +395,63 @@ nav a {
 }
 
 nav a:hover {
-    color: #ffd54f;
+    color: #7DE3E0;
 }
 
-
-/*    PARAGRAPHS */
-
+/* PARAGRAPHS */
 p {
     line-height: 1.7;
     font-size: 16px;
 }
 
-
 /* IMAGES */
-
 img {
     max-width: 100%;
     border-radius: 12px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 4px 10px rgba(23, 59, 67, 0.12);
 }
 
-/*   FORMS */
-
-input,select,textarea {
+/* FORMS */
+input,
+select,
+textarea {
     padding: 10px;
-    border: 1px solid #b2dfdb;
+    border: 1px solid #A9DDE3;
     border-radius: 8px;
     font-size: 15px;
+    background-color: #FFFFFF;
+    color: #29464D;
 }
 
 input:focus,
 select:focus,
 textarea:focus {
-    border-color: #00897b;
+    border-color: #08B7B7;
     outline: none;
 }
 
-
-/*    HORIZONTAL LINE*/
-
+/* HORIZONTAL LINE */
 hr {
     border: none;
     height: 2px;
-    background-color: #ffcc80;
+    background-color: #A9DDE3;
     margin: 30px 0;
 }
 
-
-/*    LISTS */
-
+/* LISTS */
 ul {
     line-height: 1.8;
 }
-
-/*    FOOTER*/
-
+/*html*/
+html {
+    scroll-behavior: smooth;
+}
+/* FOOTER */
 footer {
-    background-color:#ffdbbb;
-    color:black;
-border-top:2px solid #222222;
+    background-color: #173B43;
+    color: #FFFFFF;
+    border-top: 2px solid #08B7B7;
     text-align: center;
     padding: 20px;
     margin-top: 30px;
-
 }
